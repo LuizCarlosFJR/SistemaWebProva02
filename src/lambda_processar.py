@@ -1,4 +1,4 @@
-# Importa a fila simuladaa
+# Importa a fila simulada
 from .fila_simulada import obter_solicitacao
 
 def lambda_processar_handler():
